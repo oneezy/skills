@@ -3,8 +3,8 @@
 `play` is a plugin package built by @oneezy/skills-sync; its files are copies, not the place to edit.
 
 - Source: `skills/play` of oneezy/skills (https://github.com/oneezy/skills)
-- Version: 0.52.0
-- Commit: f5e0e7e7d84f845a65aeba7124c4f8f478e5cdc9 (2026-11-28T07:01:59Z)
+- Version: 0.53.0
+- Commit: c9ee4f8a81b4c334c45fdf6598208fea56fc61b7 (2026-11-29T02:44:03Z)
 - License: no LICENSE file in the library
 - Skills: play-agents, play-hi, play-unslop
 
