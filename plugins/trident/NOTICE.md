@@ -3,8 +3,8 @@
 `trident` is a plugin package built by @oneezy/skills-sync; its files are copies, not the place to edit.
 
 - Source: `skills/trident` of oneezy/skills (https://github.com/oneezy/skills)
-- Version: 0.51.0
-- Commit: 0450d028341a8a4e412bb0323197a8b5b006bea1 (2026-11-22T01:36:54Z)
+- Version: 0.52.0
+- Commit: f5e0e7e7d84f845a65aeba7124c4f8f478e5cdc9 (2026-11-28T07:01:59Z)
 - License: no LICENSE file in the library
 - Skills: oneezy-app-route, oneezy-ui-component
 
