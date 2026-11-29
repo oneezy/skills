@@ -3,10 +3,10 @@
 `oneezy` is a plugin package built by @oneezy/skills-sync; its files are copies, not the place to edit.
 
 - Source: `skills/oneezy` of oneezy/skills (https://github.com/oneezy/skills)
-- Version: 0.52.0
-- Commit: f5e0e7e7d84f845a65aeba7124c4f8f478e5cdc9 (2026-11-28T07:01:59Z)
+- Version: 0.53.0
+- Commit: c9ee4f8a81b4c334c45fdf6598208fea56fc61b7 (2026-11-29T02:44:03Z)
 - License: no LICENSE file in the library
-- Skills: oneezy-agents, oneezy-brain, oneezy-debug, oneezy-estimate, oneezy-meeting, oneezy-merge, oneezy-migrate, oneezy-naming, oneezy-remote, oneezy-skills, oneezy-status, oneezy-task-manager
+- Skills: oneezy-agents, oneezy-brain, oneezy-component, oneezy-debug, oneezy-estimate, oneezy-meeting, oneezy-merge, oneezy-migrate, oneezy-naming, oneezy-remote, oneezy-skills, oneezy-status, oneezy-task-manager
 
 Every `SKILL.md` under `skills/` carries `metadata.internal: true`: the library's own copies are the ones `npx skills` installs and updates, and these are skipped (`INSTALL_INTERNAL_SKILLS=1` re-exposes them).
 
