@@ -4,7 +4,7 @@
 
 - Source: anthropics/skills (ref `main`, skills under `skills`)
 - Version: unversioned upstream
-- Commit: dbd4588f9e1033efb41dad4bef2f7947c8993d44 (2026-10-09T18:45:49Z)
+- Commit: e4bb5d960d87126ff3b3a8af1a104b7db67560ba (2026-11-16T09:22:47-05:00)
 - License: no LICENSE among the source's attribution files
 - Skills: frontend-design
 

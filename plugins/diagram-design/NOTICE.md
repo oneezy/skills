@@ -3,8 +3,8 @@
 `diagram-design` is a plugin package built by @oneezy/skills-sync; its files are copies, not the place to edit.
 
 - Source: cathrynlavery/diagram-design (ref `main`, skills under `skills`)
-- Version: 2.6.74
-- Commit: 7a2e22170ee838e859d8142ba825d83f8b6375e6 (2026-10-10T21:10:13Z)
+- Version: 2.6.181
+- Commit: 795eec47fd376e5dda0b9e056a49520060cd2f13 (2026-11-26T19:48:56Z)
 - License: MIT, see LICENSE
 - Skills: diagram-design
 
