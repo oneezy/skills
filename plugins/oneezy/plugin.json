@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "oneezy",
-  "version": "0.55.1",
+  "version": "0.56.0",
   "description": "Justin's own skills: agents, apps, ask-oneezy, brain, component, debug, estimate, meeting, merge, migrate, naming, remote, skills, status, task-manager.",
   "author": {
     "name": "oneezy",
