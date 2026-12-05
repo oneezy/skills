@@ -3,8 +3,8 @@
 `oneezy` is a plugin package built by @oneezy/skills-sync; its files are copies, not the place to edit.
 
 - Source: `skills/oneezy` of oneezy/skills (https://github.com/oneezy/skills)
-- Version: 0.55.1
-- Commit: 7b79c9208dccb793f8b41d78ea5c2f9b1c92c4e1 (2026-11-29T07:47:50Z)
+- Version: 0.56.0
+- Commit: 3f6fcefa4230d9d16662f8735b75ab32e91c16e1 (2026-12-05T09:18:15Z)
 - License: no LICENSE file in the library
 - Skills: ask-oneezy, oneezy-agents, oneezy-apps, oneezy-brain, oneezy-component, oneezy-debug, oneezy-estimate, oneezy-meeting, oneezy-merge, oneezy-migrate, oneezy-naming, oneezy-remote, oneezy-skills, oneezy-status, oneezy-task-manager
 
