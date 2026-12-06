@@ -7,17 +7,7 @@
     {
       "name": "oneezy",
       "source": "./plugins/oneezy",
-      "description": "Justin's own skills: agents, apps, ask-oneezy, brain, component, debug, estimate, meeting, merge, migrate, naming, remote, skills, status, task-manager.",
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_USE"
-      },
-      "category": "Developer Tools"
-    },
-    {
-      "name": "play",
-      "source": "./plugins/play",
-      "description": "Justin's playground: skills he is trying out, each named play-<name>, before they move into oneezy.",
+      "description": "Justin's own skills: agents, apps, ask-oneezy, brain, component, debug, estimate, meeting, merge, migrate, naming, remote, skills, status, task-manager; with his playground (play-*) and dev (dev-*) skills.",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
