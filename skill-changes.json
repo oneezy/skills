@@ -44,6 +44,31 @@
         }
       ],
       "renamed": []
+    },
+    {
+      "date": "2026-12-06",
+      "library": "0.57.0",
+      "removed": [],
+      "renamed": [
+        {
+          "plugin": "play",
+          "skill": "play-agents",
+          "toPlugin": "oneezy",
+          "to": "play-agents"
+        },
+        {
+          "plugin": "play",
+          "skill": "play-hi",
+          "toPlugin": "oneezy",
+          "to": "play-hi"
+        },
+        {
+          "plugin": "play",
+          "skill": "play-unslop",
+          "toPlugin": "oneezy",
+          "to": "play-unslop"
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "oneezy",
-  "version": "0.56.0",
-  "description": "Justin's own skills: agents, apps, ask-oneezy, brain, component, debug, estimate, meeting, merge, migrate, naming, remote, skills, status, task-manager.",
+  "version": "0.57.0",
+  "description": "Justin's own skills: agents, apps, ask-oneezy, brain, component, debug, estimate, meeting, merge, migrate, naming, remote, skills, status, task-manager; with his playground (play-*) and dev (dev-*) skills.",
   "author": {
     "name": "oneezy",
     "url": "https://github.com/oneezy"
@@ -10,13 +10,15 @@
   "repository": "https://github.com/oneezy/skills",
   "keywords": [
     "skills",
-    "oneezy"
+    "oneezy",
+    "play",
+    "dev"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Oneezy",
     "shortDescription": "Justin's own skills",
-    "longDescription": "Justin's own skills: agents, apps, ask-oneezy, brain, component, debug, estimate, meeting, merge, migrate, naming, remote, skills, status, task-manager.",
+    "longDescription": "Justin's own skills: agents, apps, ask-oneezy, brain, component, debug, estimate, meeting, merge, migrate, naming, remote, skills, status, task-manager; with his playground (play-*) and dev (dev-*) skills.",
     "developerName": "oneezy",
     "category": "Developer Tools",
     "capabilities": [
