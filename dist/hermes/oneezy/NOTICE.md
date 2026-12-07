@@ -4,7 +4,7 @@
 
 - Source: `skills/oneezy`, `skills/dev` of oneezy/skills (https://github.com/oneezy/skills)
 - Version: 0.58.0
-- Commit: 2c0f910a3a1e3a109b5f0c01c73e2ec7483fba3c (2026-12-06T03:32:26Z)
+- Commit: bfad89d3536a0eb84e6cc38001b1e224ff3d7fef (2026-12-07T11:20:39Z)
 - License: no LICENSE file in the library
 - Skills: ask-oneezy, dev-loop-1, dev-loop-2, dev-loop-3, oneezy-agents, oneezy-apps, oneezy-bots, oneezy-brain, oneezy-code, oneezy-debug, oneezy-git, oneezy-meeting, oneezy-migrate, oneezy-naming, oneezy-remote, oneezy-skills, oneezy-status, oneezy-tasks
 
