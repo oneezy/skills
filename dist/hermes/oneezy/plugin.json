@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "oneezy",
-  "version": "0.57.0",
-  "description": "Justin's own skills: agents, apps, ask-oneezy, brain, component, debug, estimate, meeting, merge, migrate, naming, remote, skills, status, task-manager; with his playground (play-*) and dev (dev-*) skills.",
+  "version": "0.58.0",
+  "description": "Justin's own skills: agents, apps, ask-oneezy, bots, brain, code, debug, git, meeting, migrate, naming, remote, skills, status, tasks; with his dev skills (dev-*), the playground where he tries a skill out.",
   "author": {
     "name": "oneezy",
     "url": "https://github.com/oneezy"
@@ -12,7 +12,6 @@
   "keywords": [
     "skills",
     "oneezy",
-    "play",
     "dev"
   ],
   "extensions": {
@@ -20,7 +19,7 @@
       "interface": {
         "displayName": "Oneezy",
         "shortDescription": "Justin's own skills",
-        "longDescription": "Justin's own skills: agents, apps, ask-oneezy, brain, component, debug, estimate, meeting, merge, migrate, naming, remote, skills, status, task-manager; with his playground (play-*) and dev (dev-*) skills.",
+        "longDescription": "Justin's own skills: agents, apps, ask-oneezy, bots, brain, code, debug, git, meeting, migrate, naming, remote, skills, status, tasks; with his dev skills (dev-*), the playground where he tries a skill out.",
         "developerName": "oneezy",
         "category": "Developer Tools",
         "capabilities": [
